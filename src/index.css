@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+:root {
+  --font-display: 'Syne', sans-serif;
+  --font-body: 'Space Grotesk', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --bg-0: #07090d;
+  --bg-1: #0f141c;
+  --surface: #131a24;
+  --surface-2: #1a2330;
+  --text-1: #eaf0f8;
+  --text-2: #9da9ba;
+  --line: #263244;
+  --accent: #3b82f6;
+  --accent-2: #14b8a6;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at 15% 20%, rgba(59, 130, 246, 0.12), transparent 35%), var(--bg-0);
+  color: var(--text-1);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
